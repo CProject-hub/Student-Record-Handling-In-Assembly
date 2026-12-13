@@ -1,8 +1,7 @@
 STUDENT RECORD MANAGEMENT SYSTEM Initial Program – Feature and Scope
 Description Platform: 32-bit MASM Assembly with Irvine32
 
-1.  PROGRAM OVERVIEW 
-   This is an initial, menu-driven Student Record
+1.  PROGRAM OVERVIEW This is an initial, menu-driven Student Record
     Management System. It is designed to manage a small collection of
     student records using MASM assembly language and the Irvine32
     library.

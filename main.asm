@@ -1,11 +1,6 @@
 
 INCLUDE Irvine32.inc
 
-; ==========================================
-; STUDENT RECORD MANAGEMENT SYSTEM
-; MASM 32-bit + Irvine32
-; ==========================================
-
 MAX_STUDENTS = 20
 RECORD_SIZE = 40
 
