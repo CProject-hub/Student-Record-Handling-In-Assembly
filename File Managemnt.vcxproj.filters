@@ -19,4 +19,12 @@
       <Filter>Source Files</Filter>
     </MASM>
   </ItemGroup>
+  <ItemGroup>
+    <Text Include="students.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="admins.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+  </ItemGroup>
 </Project>
